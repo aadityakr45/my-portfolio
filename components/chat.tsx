@@ -32,9 +32,8 @@ import { createPortal } from "react-dom";
 import { toast } from "sonner";
 
 const SUGGESTIONS = [
-  "What did Aayush build at LoglineAI?",
+  "What did Aditya build at Wiz Digital?",
   "Summarize his multi-agent infrastructure experience",
-  "Which AWS services has he shipped with?",
   "Why should we interview him?",
 ];
 

@@ -1,14 +1,17 @@
 const STACK = [
-  "Kafka",
+  "Python",
   "PostgreSQL",
-  "Next.js",
-  "Terraform",
+  "RAG",
+  "MCP",
+  "LangChain",
+  "Multi-agent",
+  "Java",
   "Claude",
   "Redis",
-  "AWS ECS",
+  "Azure",
   "Docker",
-  "Prisma",
-  "OpenTelemetry",
+  "SpringBoot",
+  "FastAPI",
 ];
 
 const Row = ({ hidden }: { hidden?: boolean }) => (

@@ -71,8 +71,7 @@ export const Hero = () => {
           className="mb-6 font-mono text-xs uppercase tracking-[0.3em] text-amber-400"
           data-hero-fade
         >
-          Full Stack AI Engineer
-        </p>
+          Software/AI Engineer </p>
 
         <h1
           className="select-none text-[clamp(4.5rem,15vw,15rem)] font-black uppercase leading-[0.85] tracking-tighter"

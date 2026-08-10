@@ -3,7 +3,7 @@ import { CONTACT } from "@/lib/resume";
 
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
-export const alt = "Aayush Kumar · Full Stack AI Engineer";
+export const alt = "Aditya Kumar Yadav · Software/AI Engineer";
 
 export default function Image() {
   return new ImageResponse(

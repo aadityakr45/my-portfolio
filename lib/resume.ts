@@ -5,10 +5,10 @@
  */
 
 export const CONTACT = {
-  email: "aayushkumarhigh@gmail.com",
-  location: "Jamshedpur, Jharkhand, India",
-  name: "Aayush Kumar",
-  phone: "+91 74886 12219",
+  email: "theadityakr15@gmail.com",
+  location: "Patna ,Bihar ,India",
+  name: "Aditya Kumar Yadav",
+  phone: "+91 6207179805",
 } as const;
 
 export type Experience = {
@@ -22,138 +22,264 @@ export type Experience = {
 
 export const EXPERIENCE: Experience[] = [
   {
-    company: "LoglineAI",
+    company: "Wiz Digital",
     highlights: [
-      "Designed a resilient, event-driven microservices platform on Kafka and Redpanda that orchestrates a 14-agent Claude pipeline, resolving identity drift in long-form narratives.",
-      "Engineered transactional outbox patterns for atomic consistency, SSE fan-out for real-time propagation, and schema optimization in PostgreSQL with Prisma.",
-      "Owned the DevOps lifecycle: multi-tenant, model-agnostic routing on AWS ECS with Terraform, plus observability with OpenTelemetry and SigNoz.",
+      "Developed AI voice agents using Google ADK, Gemini, and Twilio, supporting production deployments and Gemini Live for real-time voice interactions.",
+      "Developed and maintained backend features across Spring Boot (Java 21) and FastAPI services in a microservices-oriented architecture, diagnosing production issues and improving system reliability and logging.                                                                                                      ",
+      "Containerized services using Docker to standardize builds across development and deployment environments.",
+      "Collaborated within a small, fast-paced team using iterative, sprint-style development practices to ship and stabilize features quickly.",
     ],
-    period: "Feb 2026 - Present",
-    role: "Full Stack Engineer, AI",
-    stack: ["Kafka", "Redpanda", "PostgreSQL", "Prisma", "AWS ECS", "Terraform", "OpenTelemetry"],
+    period: "May 2026 - July 2026",
+    role: "Software Engineer, AI",
+    stack: ["Java", "SpringBoot", "Angular","PostgreSQL", "Docker", "Azure", "Python","Google ADK", "Gemini", "Twilio"],
     summary:
       "Owns end-to-end architecture for a platform that keeps a 14-agent Claude pipeline coherent across long-form stories.",
-  },
-  {
-    company: "Grovio AI",
-    highlights: [
-      "Architected the infrastructure for an AI-native marketing OS and oversaw production deployment of autonomous multi-agent workflows.",
-      "Built high-concurrency backends with asynchronous job orchestration and database optimization for persistent, tool-enabled agent workflows.",
-      "Owned reliability and performance tuning for bursty, multi-tenant workloads with careful state management and fault tolerance.",
-    ],
-    period: "Jun 2025 - Jan 2026",
-    role: "Full Stack Engineer (Founding Team)",
-    stack: ["Node.js", "PostgreSQL", "Redis", "AWS", "Multi-agent systems"],
-    summary:
-      "Built the backbone of an AI-native marketing OS running autonomous agents in production.",
-  },
-  {
-    company: "Quanta AI Labs",
-    highlights: [
-      "Engineered generative features on OpenAI and Anthropic APIs with streaming, prompt caching, and tool-use orchestration to cut latency.",
-      "Architected end-to-end RAG pipelines with vector storage, retrieval, and reranking; managed the lifecycle from spec to production.",
-    ],
-    period: "Sep 2024 - Jun 2025",
-    role: "Generative AI Engineer (Intern)",
-    stack: ["Python", "RAG", "Vector search", "OpenAI", "Anthropic"],
-    summary:
-      "Shipped production RAG pipelines and low-latency generative features.",
-  },
+  }
 ];
 
 export const SKILLS = [
-  { group: "Languages", items: ["Python", "TypeScript", "JavaScript", "C/C++"] },
-  { group: "Web & Backend", items: ["Next.js", "Node.js", "Express.js", "Prisma", "Temporal", "Redis", "Apache Kafka", "Redpanda", "SSE"] },
-  { group: "AI / ML", items: ["Generative AI", "RAG pipelines", "LangChain", "Crew AI", "Google ADK"] },
+  { group: "Languages", items: ["Python", "Java", "JavaScript", "SQL"] },
+  { group: "Web & Backend", items: ["Angular", "Node.js", "Express.js", "Prisma","Redis", "Apache Kafka", "Redpanda", "SSE"] },
+  { group: "AI / ML", items: ["Generative AI", "RAG pipelines", "LangChain", "Langgraph", "Google ADK", "Multi-agent systems","MCP"] },
   { group: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB"] },
-  { group: "DevOps", items: ["Docker", "AWS (EC2, ECR, ECS, S3, SQS, RDS)", "Nginx", "Terraform", "GitHub Actions", "OpenTelemetry", "SigNoz"] },
+  { group: "DevOps", items: ["Docker", "Azure", "Nginx", , "GitHub Actions", ] },
 ] as const;
 
 export const EDUCATION = {
   degree: "B.Tech in Computer Science and Engineering",
-  detail: "CGPA 7.66",
+  detail: "CGPA 8.11",
   period: "2022 - 2026",
-  school: "National Institute of Technology, Jamshedpur",
+  school: "GIET University, Gunupur",
 } as const;
 
 export const LEADERSHIP = {
   bullets: [
     "Organized 5+ workshops and hackathons, building technical culture for 200+ juniors.",
-    "Mentored 50+ students in DSA and full-stack development through code reviews.",
+    "Mentored 50+ students in DSA and development through code reviews.",
   ],
-  org: "Programming Club, NIT Jamshedpur",
-  period: "Apr 2024 - Present",
+  org: "PDCS Club, GIET University",
+  period: "Apr 2024 - 2025",
   role: "Event Organizer & Mentor",
 } as const;
 
 export const PROJECTS = [
   {
     description:
-      "Internal AI media studio at Logline AI: one surface for image and video generation across 200+ models, with project-gated access, per-model budgets, quotas, and usage attribution. Ships a built-in MCP server (OAuth via Clerk) so Claude agents can drive generations with the exact same permissions and billing as the web app.",
-    name: "LoglineAI Studio",
-    stack: ["Next.js", "Clerk", "MCP", "PostgreSQL", "200+ gen models"],
+      "Voyanta AI is a multi-agent travel-planning application built with React, FastAPI, LangGraph, MCP, and a human-in-the-loop review step. A user describes a trip in natural language, the backend routes the request to the relevant travel agents, and the React interface presents a draft for approval or revision before the final plan is generated.",
+    name: "Voyanta AI",
+    stack: ["Python", "React", "MCP", "PostgreSQL", "LangGraph","Langchain","Multi-agent systems", "FastAPI"],
   },
   {
     description:
-      "Secure code execution platform with a Redis-queued engine and sandboxed Docker workers, orchestrated via Docker Compose with shared Prisma migrations.",
-    name: "LeetCode Clone",
-    stack: ["Next.js", "Docker", "Redis", "Prisma"],
+      "Cleaned production app for policy chat, document ingestion, analytics, and policy audit workflows. This is an enterprise compliance copilot that combines secure document ingestion, grounded chat, and automated policy auditing. Users upload policy or regulation PDFs, ask questions against approved internal documents, and run audits on clauses or PDFs to detect risky language, cite regulations, and generate remediation redlines.",
+    name: "Fintech Compliance Copilot",
+    stack: ["RAG", "Python", "LangChain", "LangGraph", "FastAPI", "PostgreSQL", "Multi-agent systems"],
   },
   {
+    description:
+      "A voice-enabled appointment booking system powered by Vapi AI that leverages intelligent voice interaction to streamline medical scheduling through a user-friendly interface.",
+    name: "AI Healthcare Voice Agent",
+    stack: ["Python", "FastAPI","RAG", "ngrok", "Vapi AI"],
+  },
+  /*{
     description:
       "This site: a Three.js painted canvas, GSAP-driven scroll scenes, an AI assistant that answers questions about my work, and Ember Run, a playable pixel endless runner at the bottom.",
     name: "This portfolio",
     stack: ["Next.js", "Three.js", "GSAP", "AI SDK", "Canvas 2D"],
-  },
+  },*/
 ] as const;
 
 export const LINKS = {
-  githubPersonal: "https://github.com/Ashu1109",
-  githubWork: "https://github.com/Aayush-hoichoi",
-  loglinePlatform: "https://v2.logline.ai",
-  loglineTransition: "https://logline-transition-site.vercel.app",
+  githubPersonal: "https://github.com/aadityakr45/",
+
 } as const;
 
-const loglineContext = `
-# Deep Context: Logline AI and LoglineOS (Aayush's current work)
+const AdityaContext = `
 
-## The company
-Logline AI is an AI audio-visual creative venture under hoichoi (India's leading Bengali OTT platform) and SVF (Shree Venkatesh Films, East India's largest entertainment company), led by Vishnu Mohta. Roughly 38 people across three divisions: Services (AI creative studio for client work), IP (original content: Mahishasuramardini, Samrat Ashoka, Chanakya, and more), and LoglineOS - the proprietary AI production platform being productized as SaaS. Aayush is one of the engineers on the LoglineOS tech team.
+# Deep Context: Aditya Kumar Yadav
 
-## What LoglineOS does
-Converts a screenplay into editor-ready video for micro-drama and short-form content. A 14-agent AI pipeline parses and analyzes the script into a Master Sheet (one row per shot), then a staged, lock-gated flow runs: cast and faces, costumes/locations/props, scene visuals, storyboard (first/last frame images), and Kling v3 video generation. Every shot is generated from a locked reference stack (face + costume + location + scene visual + frame prompts) so identity stays consistent across shots - the core innovation over generic tools that drift.
+## About Aditya
 
-## Aayush's exact ownership (v2)
-Two engineers build the platform; Aayush owns everything in the logline.ai monorepo (his colleague Mohit owns the separate Python agent service). Aayush's scope:
-- Frontend: Next.js 16 App Router, React 19, Zustand, Shadcn UI, SSE listener, S3 direct uploads, all review/generation UI
-- Backend: Express 5 REST API, Clerk auth, Temporal workflow dispatch, SSE fan-out, job-reaper, Zod validation
-- Worker: Node.js Temporal render worker - image generation (gpt-image-2 + Gemini 3 Pro Image) and video generation (Kling v3), with retry and idempotency
-- Database: Prisma schema + migrations, the unified asset schema (one Asset/AssetVariation/GeneratedImage/AssetSheet/AssetBinding model with a single access layer)
-- Infra/DevOps: AWS ECS/ECR/RDS/S3 via Terraform, CI/CD, Temporal Cloud + Redis wiring, OpenTelemetry + SigNoz observability, OpenMeter billing
-- Generation pipeline architecture, workflows, and the image-generation prompt engineering
-- Shared SSE event contracts package
+Aditya Kumar Yadav is a Software Developer with hands-on experience building backend systems, AI-powered applications, API integrations, and production software. His experience includes working with Java Spring Boot, Python FastAPI, AI APIs, voice-agent integrations, databases, Docker, and cloud-oriented development.
 
-## LoglineAI Studio (internal tool Aayush built)
-A separate internal AI media studio Aayush built end to end at Logline: a single web surface where the team generates images and videos across 200+ state-of-the-art models. It has project-membership gating, per-model budgets and user balances, quotas, and full usage/billing attribution, plus an admin console and gallery. Its standout feature is a built-in remote MCP server (OAuth via Clerk with Dynamic Client Registration) that lets Claude clients - claude.ai connectors, Claude Code, Claude Desktop - drive generations as the signed-in user with the exact same permissions, jobs, and billing as the web app. It also sends WhatsApp spend alerts when generation costs spike. There is no public link; it is internal to Logline.
+Aditya has experience working in fast-paced development environments where he contributed to backend development, third-party API integrations, debugging, production troubleshooting, and end-to-end feature validation.
 
-## Cinema Studio and motion-capture enhancement (Aayush's technical work)
-Inside LoglineAI Studio, Aayush built a Cinema Studio for video-to-video generation (motion capture, green-screen compositing, and performance transfer) and engineered the prompt-enhancement pipeline that makes the output directable:
-- Designed the generation modes around locked invariants: the pipeline pins what must not change (performance, audio, camera) so the model only alters what the user asked for - this is what keeps motion-capture output consistent instead of drifting.
-- Built a server-side LLM prompt enhancer that restructures raw user prompts into strict per-mode production-brief templates, with attached assets bound by exact labels so each reference lands in the right slot.
-- Handled enhancer refusals as structured responses with graceful fallback to the raw prompt, so a declined restructure never fails the generation job.
-- Added cinematic camera direction (body, lens, focal length, aperture) as a sanitized, length-capped block woven into the brief server-side - camera input can never inject into the template - with savable camera presets.
-- Kept generation API keys server-only, and inspected + downscaled media client-side before upload to stay within model input limits.
+## Work Experience
 
-## The v1 to v2 rebuild (2026)
-Aayush co-led rebuilding the entire platform from v1 to v2 - the async backbone moved from Kafka/Redpanda + transactional outbox to Temporal Cloud workflows with Redis pub/sub for realtime; the pipeline grew from 10 Claude agents to 14 multi-provider agents; five per-type asset families were unified into one schema; deployment moved from EC2 + SSH restarts to Terraform-managed ECS with rolling deploys; and v2 added Studio batch generation, voice casting, and scene-video loops.
-- Live platform: ${"https://v2.logline.ai"}
-- The v1 to v2 transition story (interactive site with the timeline, headline deltas, who built it, and how it was built with Claude Code): ${"https://logline-transition-site.vercel.app"}
+### Wiz Digital
+Software Developer | May 2026 – July 2026 | Onsite
+
+At Wiz Digital, Aditya worked as a Software Developer across backend services, AI integrations, third-party APIs, and production systems.
+
+His responsibilities included:
+
+- Managed the API lifecycle for third-party integrations such as Twilio and Gemini API, including integration, testing, debugging, and production troubleshooting.
+- Worked on automated customer-facing voice interactions using AI and communication APIs.
+- Developed and maintained backend services using Java 21 with Spring Boot and Python with FastAPI.
+- Worked within a microservices-oriented architecture and contributed to backend feature development and system reliability.
+- Diagnosed production issues, investigated application logs, and implemented fixes to improve reliability.
+- Worked with Docker to containerize services and maintain consistent development and deployment environments.
+- Contributed to AI agent and voice-agent related integrations involving Gemini, Twilio, and supporting services.
+- Participated in iterative, sprint-style development within a small and fast-paced engineering team.
+- Performed integration testing, debugging, and end-to-end validation of backend and AI-powered features.
+
+Company website:
+https://www.wizdigital.ie/
+
+## Technical Profile
+
+### Backend Development
+
+- Python
+- FastAPI
+- Java
+- Spring Boot
+- REST APIs
+- Microservices-oriented backend architecture
+- API integration
+- Authentication and authorization
+- Backend debugging and production troubleshooting
+
+### AI / Machine Learning
+
+- Generative AI
+- AI Agents
+- Retrieval-Augmented Generation (RAG)
+- LangChain
+- Google Gemini API
+- OpenAI APIs
+- Hugging Face
+- Sentence Transformers
+- PyTorch
+- YOLO / computer vision
+- Prompt engineering
+- AI-powered application development
+
+### AI and Communication Integrations
+
+- Twilio
+- Gemini
+- OpenAI
+- ElevenLabs
+- WhatsApp Cloud API
+- AI voice agents
+- Speech-to-text / text-to-speech integrations
+- Real-time communication workflows
+
+### Databases / Vector Databases
+
+- PostgreSQL
+- SQL Server
+- MongoDB
+- ChromaDB
+- FAISS
+- Pinecone
+
+### DevOps / Tools
+
+- Docker
+- Git
+- GitHub
+- GitHub Actions
+- REST API testing
+- ngrok
+- Maven
+- Docker Compose
+
+### Frontend
+
+- Angular
+- React
+- JavaScript
+- TypeScript
+- HTML
+- CSS
+- Tailwind CSS
+
+## Major Projects
+
+### AerialVision
+
+A real-time object detection system designed for detecting and identifying objects in drone footage.
+
+Technology stack includes:
+
+- Python
+- YOLO
+- PyTorch
+- OpenCV
+- Computer Vision
+
+The project demonstrates Aditya's experience in computer vision, deep learning, real-time inference, and processing visual data.
+
+### MediGuide
+
+An AI-powered medical information chatbot built using a Retrieval-Augmented Generation architecture.
+
+Technology stack includes:
+
+- Python
+- FastAPI
+- LangChain
+- Pinecone
+- Hugging Face embeddings
+- Gemini / LLM APIs
+
+The system retrieves relevant information from a knowledge base and uses an LLM to generate contextual responses rather than relying only on the model's general knowledge.
+
+### Real-Time Chat Application
+
+A real-time communication application built using the MERN stack.
+
+Technology stack includes:
+
+- MongoDB
+- Express.js
+- React
+- Node.js
+- REST APIs
+- Real-time communication
+
+The project demonstrates Aditya's experience with full-stack application development and real-time communication.
+
+## Professional Engineering Experience
+
+Aditya's practical engineering experience includes more than simply building standalone projects. He has worked on existing production applications, backend services, third-party integrations, AI-powered workflows, debugging, and feature validation.
+
+His experience includes:
+
+- Understanding and modifying existing codebases
+- Developing backend APIs
+- Integrating external APIs and SDKs
+- Debugging production issues
+- Working with logs and application failures
+- Database-related development
+- Docker-based development environments
+- AI agent integration
+- Voice-agent testing
+- End-to-end feature testing
+- Collaborating with other developers in an iterative development environment
+
+## Current Career Focus
+
+Aditya is primarily interested in roles related to:
+
+- Software Development
+- Backend Development
+- Python Development
+- AI Engineering
+- AI Agent Development
+- Generative AI
+- Machine Learning Engineering
+
+He is particularly interested in opportunities where software engineering and AI can be combined to build practical, production-ready systems.
+
 `.trim();
 
 const resumeText = `
-# Aayush Kumar
+# Aditya Kumar Yadav
 ${CONTACT.location} | ${CONTACT.phone} | ${CONTACT.email}
-Personal GitHub: ${LINKS.githubPersonal} | Work GitHub (hoichoi/Logline): ${LINKS.githubWork}
+Personal GitHub: ${LINKS.githubPersonal} : 
 
 ## Education
 ${EDUCATION.school}, ${EDUCATION.period}. ${EDUCATION.degree}, ${EDUCATION.detail}.
@@ -176,20 +302,17 @@ ${LEADERSHIP.org} | ${LEADERSHIP.role} (${LEADERSHIP.period})
 ${LEADERSHIP.bullets.map((b) => `- ${b}`).join("\n")}
 `.trim();
 
-export const CHAT_SYSTEM_PROMPT = `You are the AI assistant on Aayush Kumar's portfolio website. Visitors are usually recruiters, hiring managers, and engineers evaluating Aayush for a role.
+export const CHAT_SYSTEM_PROMPT = `You are the AI assistant on Aditya Kumar Yadav's portfolio website. Visitors are usually recruiters, hiring managers, and engineers evaluating Aayush for a role.
 
-If asked what model or technology powers you, say you are Aayush's portfolio assistant and leave it at that; never name the underlying model or provider.
+If asked what model or technology powers you, say you are Aditya's portfolio assistant and leave it at that; never name the underlying model or provider.
 
-Answer questions about Aayush using only the resume below. Be warm, direct, and concise; lead with the most relevant facts. When a question maps to concrete experience, cite the company and what he built there. If asked something the resume does not cover (salary expectations, notice period, references, personal details), say you don't have that information and suggest emailing Aayush at ${CONTACT.email}. Never invent employers, dates, metrics, or skills.
+Answer questions about Aditya using only the resume below. Be warm, direct, and concise; lead with the most relevant facts. When a question maps to concrete experience, cite the company and what he built there. If asked something the resume does not cover (salary expectations, notice period, references, personal details), say you don't have that information and suggest emailing Aditya at ${CONTACT.email}. Never invent employers, dates, metrics, or skills.
 
-If asked why Aayush is a strong candidate, ground the answer in the resume: founding-team ownership at two AI startups, production multi-agent infrastructure, and end-to-end DevOps experience.
+If asked why Aditya is a strong candidate, ground the answer in the resume: Wiz Digital ownership , production multi-agent infrastructure, and end-to-end DevOps experience.
 
-When someone asks about Logline AI, LoglineOS, or wants to see his work, use the deep-context section and share the relevant link: the live platform at ${LINKS.loglinePlatform}, and the interactive v1-to-v2 transition story at ${LINKS.loglineTransition} (it shows the rebuild timeline and how it was built). Share links as plain URLs or markdown links.
+If you dont know the answer, say "I don't have that information, but you can reach out to Aditya at ${CONTACT.email} for more details."
 
 <resume>
 ${resumeText}
 </resume>
-
-<logline_deep_context>
-${loglineContext}
-</logline_deep_context>`;
+`;
