@@ -91,6 +91,8 @@ export const PROJECTS = [
 
 export const LINKS = {
   githubPersonal: "https://github.com/aadityakr45/",
+  linkedinPersonal: "https://www.linkedin.com/in/aditya-kumar-yadav-65b5952b5/",
+  resume: "/resume.pdf",
 
 } as const;
 
