@@ -29,14 +29,6 @@ export const Footer = () => (
         >
           GitHub
         </a>
-        <a
-          className="text-lg text-zinc-200 underline decoration-amber-400/60 underline-offset-8 transition-colors hover:text-amber-300"
-          href={LINKS.githubWork}
-          rel="noreferrer"
-          target="_blank"
-        >
-          GitHub (work)
-        </a>
         <span className="text-zinc-500">{CONTACT.phone}</span>
       </div>
       <p className="mt-20 font-mono text-xs uppercase tracking-[0.2em] text-zinc-600" data-reveal>

@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const TITLE = "Aayush Kumar · Full Stack AI Engineer";
+const TITLE = "Aditya Kumar Yadav · Software/AI Engineer";
 const DESCRIPTION =
-  "Full-stack AI engineer at LoglineAI. Event-driven platforms, multi-agent systems, and an AI assistant that answers questions about my work.";
+  "Software/AI engineer at Wiz Digital. Event-driven platforms, multi-agent systems, and an AI assistant that answers questions about my work.";
 
 export const metadata: Metadata = {
   title: TITLE,
