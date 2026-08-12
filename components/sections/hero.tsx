@@ -1,7 +1,7 @@
 "use client";
 
 import { Sculpture } from "@/components/three/sculpture";
-import { CONTACT } from "@/lib/resume";
+import { CONTACT, LINKS } from "@/lib/resume";
 import { useGSAP } from "@gsap/react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -9,7 +9,8 @@ import { useRef } from "react";
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
-const [firstName, lastName] = CONTACT.name.split(" ");
+const [firstName, ...lastNameParts] = CONTACT.name.split(" ");
+const lastName = lastNameParts.join(" ");
 
 export const Hero = () => {
   const scope = useRef<HTMLElement>(null);
@@ -78,12 +79,18 @@ export const Hero = () => {
           data-hero-name
         >
           <span className="block overflow-hidden pb-1">
-            <span className="block text-zinc-100" data-hero-line>
+            <span
+              className="block text-[clamp(4.5rem,15vw,15rem)] text-zinc-100"
+              data-hero-line
+            >
               {firstName}
             </span>
           </span>
           <span className="block overflow-hidden pb-2">
-            <span className="text-outline block" data-hero-line>
+            <span
+              className="text-outline block whitespace-nowrap text-[clamp(2rem,8.5vw,11rem)]"
+              data-hero-line
+            >
               {lastName}
             </span>
           </span>
@@ -97,18 +104,29 @@ export const Hero = () => {
             I build event-driven platforms that keep multi-agent systems
             honest.
           </p>
-          <div className="flex items-center gap-4" data-hero-fade>
+          <div
+            className="flex w-full flex-nowrap items-center gap-2 md:w-auto md:gap-4"
+            data-hero-fade
+          >
             <a
-              className="rounded-full bg-amber-400 px-8 py-4 text-sm font-semibold text-zinc-950 transition-colors hover:bg-amber-300 active:scale-[0.98]"
+              className="flex-1 whitespace-nowrap rounded-full bg-amber-400 px-3 py-3 text-center text-xs font-semibold text-zinc-950 transition-colors hover:bg-amber-300 active:scale-[0.98] sm:px-5 sm:py-3.5 sm:text-sm md:flex-none md:px-8 md:py-4"
               href="#chat"
             >
               Ask my AI
             </a>
             <a
-              className="rounded-full border border-zinc-700 px-8 py-4 text-sm font-medium text-zinc-200 transition-colors hover:border-amber-400/60 hover:text-amber-300 active:scale-[0.98]"
+              className="flex-1 whitespace-nowrap rounded-full border border-zinc-700 px-3 py-3 text-center text-xs font-medium text-zinc-200 transition-colors hover:border-amber-400/60 hover:text-amber-300 active:scale-[0.98] sm:px-5 sm:py-3.5 sm:text-sm md:flex-none md:px-8 md:py-4"
               href={`mailto:${CONTACT.email}`}
             >
               Contact
+            </a>
+            <a
+              className="flex-1 whitespace-nowrap rounded-full border border-amber-400/60 px-3 py-3 text-center text-xs font-medium text-amber-300 transition-colors hover:bg-amber-400 hover:text-zinc-950 active:scale-[0.98] sm:px-5 sm:py-3.5 sm:text-sm md:flex-none md:px-8 md:py-4"
+              href={LINKS.resume}
+              rel="noreferrer"
+              target="_blank"
+            >
+              Resume
             </a>
           </div>
         </div>

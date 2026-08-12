@@ -1,6 +1,6 @@
 import { CONTACT } from "@/lib/resume";
 
-const LINKS = [
+const NAV_LINKS = [
   { href: "#journey", label: "Journey" },
   { href: "#chat", label: "Chat" },
   { href: "#contact", label: "Contact" },
@@ -16,7 +16,7 @@ export const Nav = () => (
         {CONTACT.name}
       </a>
       <div className="flex items-center gap-4 sm:gap-8">
-        {LINKS.map((link) => (
+        {NAV_LINKS.map((link) => (
           <a
             className="font-mono text-xs uppercase tracking-[0.2em] text-zinc-400 transition-colors hover:text-amber-300"
             href={link.href}

@@ -37,6 +37,9 @@ const SUGGESTIONS = [
   "Why should we interview him?",
 ];
 
+const FALLBACK_MESSAGE =
+  "I’m sorry for the inconvenience, my resume assistant is temporarily unavailable. You can [view my resume](/resume.pdf) or [download it](/resume.pdf) instead. Thank you for your understanding.";
+
 const MessageParts = ({ message }: { message: UIMessage }) => (
   <div className="min-w-0">
     {message.parts.map((part, index) => {
@@ -101,9 +104,33 @@ export const Chat = () => {
   const [text, setText] = useState("");
   const [expanded, setExpanded] = useState(false);
 
-  const { messages, sendMessage, status, stop } = useChat({
+  const { messages, sendMessage, setMessages, status, stop } = useChat({
     onError: (error) => {
-      toast.error("The assistant hit a snag", { description: error.message });
+      console.error("[resume-assistant] request failed", error);
+      setMessages((currentMessages) => {
+        const lastMessage = currentMessages.at(-1);
+        const alreadyAdded =
+          lastMessage?.role === "assistant" &&
+          lastMessage.parts.some(
+            (part) => part.type === "text" && part.text === FALLBACK_MESSAGE
+          );
+
+        if (alreadyAdded) {
+          return currentMessages;
+        }
+
+        return [
+          ...currentMessages,
+          {
+            id: `fallback-${Date.now()}`,
+            role: "assistant",
+            parts: [{ type: "text", text: FALLBACK_MESSAGE, state: "done" }],
+          },
+        ];
+      });
+      toast.error("The resume assistant is temporarily unavailable", {
+        description: "Please use the resume links below for now.",
+      });
     },
     transport: new DefaultChatTransport({ api: "/api/chat" }),
   });
