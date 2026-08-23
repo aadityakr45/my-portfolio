@@ -1,6 +1,6 @@
 import { Reveal } from "@/components/scroll/reveal";
 import { PROJECTS } from "@/lib/resume";
-import { ArrowUpRightIcon } from "lucide-react";
+import { ArrowUpRightIcon, GitBranchIcon } from "lucide-react";
 
 export const Projects = () => (
   <Reveal className="mx-auto max-w-[1600px] px-6 py-32 lg:px-12" id="projects">
@@ -27,6 +27,19 @@ export const Projects = () => (
             <p className="max-w-2xl text-lg leading-relaxed text-zinc-400">
               {project.description}
             </p>
+            {project.github ? (
+              <a
+                aria-label={`View ${project.name} on GitHub`}
+                className="mt-6 inline-flex items-center gap-2 rounded-full border border-zinc-700 px-4 py-2 text-sm font-medium text-zinc-200 transition-colors hover:border-amber-400 hover:text-amber-300"
+                href={project.github}
+                rel="noreferrer"
+                target="_blank"
+              >
+                <GitBranchIcon className="size-4" />
+                View on GitHub
+                <ArrowUpRightIcon className="size-4" />
+              </a>
+            ) : null}
             <p className="mt-5 font-mono text-xs uppercase tracking-[0.2em] text-zinc-600">
               {project.stack.join("  /  ")}
             </p>

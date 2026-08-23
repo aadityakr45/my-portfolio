@@ -1,4 +1,4 @@
-import { anthropic } from "@ai-sdk/anthropic";
+import { createGoogleGenerativeAI } from "@ai-sdk/google";
 import {
   convertToModelMessages,
   createUIMessageStreamResponse,
@@ -12,9 +12,15 @@ import { CHAT_SYSTEM_PROMPT } from "@/lib/resume";
 export const maxDuration = 30;
 
 export async function POST(req: Request) {
-  if (!process.env.ANTHROPIC_API_KEY) {
+  const geminiApiKey =
+    process.env.GOOGLE_GENERATIVE_AI_API_KEY || process.env.GEMINI_API_KEY;
+
+  if (!geminiApiKey) {
     return Response.json(
-      { error: "Chat is not configured. Missing ANTHROPIC_API_KEY." },
+      {
+        error:
+          "Chat is not configured. Add GOOGLE_GENERATIVE_AI_API_KEY or GEMINI_API_KEY to .env.local.",
+      },
       { status: 500 }
     );
   }
@@ -38,11 +44,12 @@ export async function POST(req: Request) {
     return Response.json({ error: "Conversation too long." }, { status: 400 });
   }
 
+  const google = createGoogleGenerativeAI({ apiKey: geminiApiKey });
   const result = streamText({
     instructions: CHAT_SYSTEM_PROMPT,
     maxOutputTokens: 1024,
     messages: await convertToModelMessages(messages),
-    model: anthropic("claude-sonnet-5"),
+    model: google("gemini-2.5-flash"),
     onError: ({ error }) => {
       console.error("[chat] stream failed", error);
     },

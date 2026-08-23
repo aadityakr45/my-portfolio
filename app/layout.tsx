@@ -22,7 +22,7 @@ const DESCRIPTION =
 export const metadata: Metadata = {
   title: TITLE,
   description: DESCRIPTION,
-  metadataBase: new URL("https://aayush-portfolio-flax.vercel.app"),
+  //metadataBase: new URL("https://aayush-portfolio-flax.vercel.app"),
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,

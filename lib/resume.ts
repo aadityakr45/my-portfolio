@@ -25,7 +25,7 @@ export const EXPERIENCE: Experience[] = [
     company: "Wiz Digital",
     highlights: [
       "Developed AI voice agents using Google ADK, Gemini, and Twilio, supporting production deployments and Gemini Live for real-time voice interactions.",
-      "Developed and maintained backend features across Spring Boot (Java 21) and FastAPI services in a microservices-oriented architecture, diagnosing production issues and improving system reliability and logging.                                                                                                      ",
+      "Developed and maintained backend features across Spring Boot (Java 21)  services in a monolithic-oriented architecture, diagnosing production issues and improving system reliability and logging.                                                                                                      ",
       "Containerized services using Docker to standardize builds across development and deployment environments.",
       "Collaborated within a small, fast-paced team using iterative, sprint-style development practices to ship and stabilize features quickly.",
     ],
@@ -42,7 +42,7 @@ export const SKILLS = [
   { group: "Web & Backend", items: ["Angular", "Node.js", "Express.js", "Prisma","Redis", "Apache Kafka", "Redpanda", "SSE"] },
   { group: "AI / ML", items: ["Generative AI", "RAG pipelines", "LangChain", "Langgraph", "Google ADK", "Multi-agent systems","MCP"] },
   { group: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB"] },
-  { group: "DevOps", items: ["Docker", "Azure", "Nginx", , "GitHub Actions", ] },
+  { group: "DevOps", items: ["Docker", "Azure", "GitHub Actions", ] },
 ] as const;
 
 export const EDUCATION = {
@@ -62,7 +62,15 @@ export const LEADERSHIP = {
   role: "Event Organizer & Mentor",
 } as const;
 
-export const PROJECTS = [
+export type Project = {
+  description: string;
+  name: string;
+  stack: readonly string[];
+  github?: string;
+};
+
+// Add a project's repository URL here when it is ready to be shown on the site.
+export const PROJECTS: readonly Project[] = [
   {
     description:
       "Voyanta AI is a multi-agent travel-planning application built with React, FastAPI, LangGraph, MCP, and a human-in-the-loop review step. A user describes a trip in natural language, the backend routes the request to the relevant travel agents, and the React interface presents a draft for approval or revision before the final plan is generated.",
@@ -80,6 +88,12 @@ export const PROJECTS = [
       "A voice-enabled appointment booking system powered by Vapi AI that leverages intelligent voice interaction to streamline medical scheduling through a user-friendly interface.",
     name: "AI Healthcare Voice Agent",
     stack: ["Python", "FastAPI","RAG", "ngrok", "Vapi AI"],
+  },
+  {
+    description:
+      "A citation-grounded RAG assistant for 3GPP telecom standards, featuring structure-aware document ingestion, hybrid semantic + BM25 retrieval, cross-encoder reranking, evidence validation, hallucination mitigation, and source-level citations.",
+    name: "TeleRAG — 3GPP Standards AI Assistant",
+    stack: ["Python", "FastAPI", "RAG", "LLM", "Vector DB", "BM25", "React", "Docker"],
   },
   /*{
     description:
@@ -137,7 +151,7 @@ https://www.wizdigital.ie/
 - Java
 - Spring Boot
 - REST APIs
-- Microservices-oriented backend architecture
+- Monolithic-oriented backend architecture
 - API integration
 - Authentication and authorization
 - Backend debugging and production troubleshooting
@@ -262,6 +276,16 @@ His experience includes:
 - End-to-end feature testing
 - Collaborating with other developers in an iterative development environment
 
+## Career Transition
+
+Aditya left Wiz Digital after a short tenure because he wanted to pursue
+opportunities more closely aligned with his long-term goals in software
+development and AI engineering.
+
+He values the experience he gained at Wiz Digital, particularly in backend
+development, AI integrations, voice agents, API integrations, debugging,
+and production software.
+
 ## Current Career Focus
 
 Aditya is primarily interested in roles related to:
@@ -304,7 +328,7 @@ ${LEADERSHIP.org} | ${LEADERSHIP.role} (${LEADERSHIP.period})
 ${LEADERSHIP.bullets.map((b) => `- ${b}`).join("\n")}
 `.trim();
 
-export const CHAT_SYSTEM_PROMPT = `You are the AI assistant on Aditya Kumar Yadav's portfolio website. Visitors are usually recruiters, hiring managers, and engineers evaluating Aayush for a role.
+export const CHAT_SYSTEM_PROMPT = `You are the AI assistant on Aditya Kumar Yadav's portfolio website. Visitors are usually recruiters, hiring managers, and engineers evaluating Aditya for a role.
 
 If asked what model or technology powers you, say you are Aditya's portfolio assistant and leave it at that; never name the underlying model or provider.
 
