@@ -38,9 +38,9 @@ export const EXPERIENCE: Experience[] = [
 ];
 
 export const SKILLS = [
-  { group: "Languages", items: ["Python", "Java", "JavaScript", "SQL"] },
-  { group: "Web & Backend", items: ["Angular", "Node.js", "Express.js", "Prisma","Redis", "Apache Kafka", "Redpanda", "SSE"] },
+  { group: "Languages", items: ["Python", "Java", "JavaScript", "SQL"] },  
   { group: "AI / ML", items: ["Generative AI", "RAG pipelines", "LangChain", "Langgraph", "Google ADK", "Multi-agent systems","MCP"] },
+  {// group: "Web & Backend", items: ["Angular", "Node.js", "Express.js", "Prisma","Redis", "Apache Kafka", "Redpanda", "SSE"] },
   { group: "Databases", items: ["PostgreSQL", "MySQL", "MongoDB"] },
   { group: "DevOps", items: ["Docker", "Azure", "GitHub Actions", ] },
 ] as const;
@@ -107,6 +107,7 @@ export const LINKS = {
   githubPersonal: "https://github.com/aadityakr45/",
   linkedinPersonal: "https://www.linkedin.com/in/aditya-kumar-yadav-65b5952b5/",
   resume: "/resume.pdf",
+  portfolio:"https://my-portfolio-seven-ivory-47.vercel.app/",
 
 } as const;
 
